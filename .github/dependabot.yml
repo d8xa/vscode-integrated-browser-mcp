@@ -1,0 +1,7 @@
+version: 2
+updates:
+  # Moves the commit SHAs that the workflows pin actions to onto new releases.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
